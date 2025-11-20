@@ -1,0 +1,20 @@
+{
+  "projects": [
+    {
+      "name": "user-service",
+      "path": "D:\\work\\repos\\user-service"
+    },
+    {
+      "name": "payment-gateway",
+      "path": "D:\\work\\repos\\payment-gateway"
+    },
+    {
+      "name": "order-system",
+      "path": "/home/dev/projects/order-system"
+    },
+    {
+      "name": "admin-dashboard",
+      "path": "C:\\Users\\YourName\\projects\\admin-dashboard"
+    }
+  ]
+}
